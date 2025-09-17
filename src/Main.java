@@ -19,6 +19,7 @@ public class Main {
         System.out.println("Данные Ф. И. О. сотрудника для заполнения отчета — " + upperCaseFullName);
 
         System.out.println("Задача3");
+
         String fullName2= "Иванов Семён Семёнович";
         String correctedFullName = fullName2.replace('ё', 'е');
         System.out.println("Данные Ф. И. О. сотрудника — " + correctedFullName);
